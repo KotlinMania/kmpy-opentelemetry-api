@@ -74,7 +74,7 @@ done < "$scratch/layout"
 (("${#selected_outputs[@]}" > 0))
 "$cli" translate-batch \
     --package-prefix io.github.kotlinmania.opentelemetryapi \
-    --source-root "$source_root"
+    --source-root "$source_root" \
     --external-root "typing_extensions:io.github.kotlinmania.typingextensions=$root/../kmpy-typing-extensions/tmp/typing_extensions-4.16.0/src" \
     --output-root "$scratch" \
     --provenance-prefix "$provenance_prefix" \
